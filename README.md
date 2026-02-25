@@ -27,7 +27,7 @@ learning methods attempt to learn a nonlinear mapping from degraded images to we
 references. However, lightweight models under constrained data conditions may exhibit limitations in 
 generalization and structural preservation. 
  
-      This project investigates: 
+   This project investigates: 
 • Whether handcrafted statistical features can distinguish illumination conditions. 
 • How classical enhancement techniques compare to learning-based approaches. 
 • Whether quantitative metrics align with perceptual quality. 
